@@ -1,0 +1,22 @@
+
+{
+  "name": "Chemist Pro",
+  "short_name": "Chemist",
+  "description": "منصة الكيمياء المتكاملة - جدول دوري ذكي ومختبر افتراضي",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "icons": [
+    {
+      "src": "https://fonts.gstatic.com/s/i/materialiconsoutlined/science/v12/24px.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "https://fonts.gstatic.com/s/i/materialiconsoutlined/science/v12/24px.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Chemist Pro - الإصدار النهائي",
+  "description": "منصة كيميائية متطورة تدعم العرض الشبكي للكمبيوتر والقوائم للهواتف، مع ميزات الذكاء الاصطناعي.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
